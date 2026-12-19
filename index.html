@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday, My Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400;1,9..144,600&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="twinkle" aria-hidden="true"></canvas>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-text">
+      <p class="hero-kicker">Tonight the lights are on for you</p>
+      <h1>Happy Birthday,<br><span class="her-name">My Love</span></h1>
+      <a class="btn" href="#wish">Start your surprise</a>
+    </div>
+    <figure class="hero-photo">
+      <img src="images/her.jpg" alt="Birthday girl smiling under string lights in a pink kurta">
+    </figure>
+  </header>
+
+  <main>
+    <!-- WISH -->
+    <section id="wish" class="section wish">
+      <h2>Make a wish</h2>
+      <p class="section-note">Tap the candles to blow them out, then keep your wish a secret.</p>
+
+      <div class="cake" id="cake" role="button" tabindex="0" aria-label="Blow out the candles">
+        <div class="candles">
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+          <span class="candle"><i class="flame"></i></span>
+        </div>
+        <div class="tier tier-top"></div>
+        <div class="tier tier-bottom"></div>
+        <div class="plate"></div>
+      </div>
+      <p id="wish-msg" class="wish-msg" aria-live="polite"></p>
+    </section>
+
+    <!-- LETTER -->
+    <section id="letter" class="section letter-section">
+      <div class="letter">
+        <h2>A letter for you</h2>
+        <p>My dearest <span class="her-name">love</span>,</p>
+        <p>Happy Birthday to the girl who made my ordinary days feel like festivals. Your smile is the first thing that makes my heart go quiet and loud at the same time. When you laugh, the whole world seems to be wrapped in fairy lights, just like tonight.</p>
+        <p>Thank you for your patience, your warmth, and your little habits that I have fallen in love with: the way you tease me, the way you care without making a fuss, the way you make a simple evening feel like a memory. With you, home is not a place. It is a feeling.</p>
+        <p>On your special day, I wish you a year full of laughter, soft mornings, big dreams coming true, and every happiness you give to others coming back to you tenfold. Whatever tomorrow brings, I want to hold your hand through it.</p>
+        <p>You are my favourite person, my best friend, and my forever. I love you more than these words can ever say.</p>
+        <p class="sign">Forever yours,<br><span class="Gagandeep">Me</span></p>
+      </div>
+    </section>
+
+    <!-- GAMES -->
+    <section id="games" class="section games">
+      <h2>Birthday games</h2>
+      <p class="section-note">Three little games, made just for you.</p>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="memory">Match the hearts</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="catch">Catch the love</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="quiz">Us quiz</button>
+      </div>
+
+      <!-- Game 1: memory -->
+      <div class="panel active" id="panel-memory" role="tabpanel">
+        <div class="game-bar">
+          <span>Moves: <strong id="mem-moves">0</strong></span>
+          <span>Pairs: <strong id="mem-pairs">0</strong> / 6</span>
+          <button class="btn small" id="mem-reset">Shuffle again</button>
+        </div>
+        <div class="memory-grid" id="mem-grid"></div>
+        <p class="game-msg" id="mem-msg" aria-live="polite"></p>
+      </div>
+
+      <!-- Game 2: catch -->
+      <div class="panel" id="panel-catch" role="tabpanel">
+        <div class="game-bar">
+          <span>Score: <strong id="catch-score">0</strong></span>
+          <span>Time: <strong id="catch-time">30</strong>s</span>
+          <button class="btn small" id="catch-start">Start</button>
+        </div>
+        <div class="catch-area" id="catch-area">
+          <p class="catch-hint" id="catch-hint">Tap Start, then catch as many hearts as you can in 30 seconds.</p>
+        </div>
+        <p class="game-msg" id="catch-msg" aria-live="polite"></p>
+      </div>
+
+      <!-- Game 3: quiz -->
+      <div class="panel" id="panel-quiz" role="tabpanel">
+        <div class="quiz" id="quiz"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with all my love, only for <span class="her-name">you</span>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
